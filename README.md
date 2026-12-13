@@ -25,7 +25,6 @@ This repository contains the published frontend and project documentation. The d
 ```
 .
 ├── index.html
-├── .nojekyll
 ├── README.md
 └── docs/
     ├── data-and-architecture.md
