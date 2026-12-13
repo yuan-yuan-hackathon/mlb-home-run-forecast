@@ -1,6 +1,6 @@
 # Model evaluation
 
-## Reported 2026 held-out results
+## Dashboard's reported 2026 held-out results
 
 The dashboard reports player-week home-run forecasts for a held-out 2026 season.
 
@@ -30,6 +30,7 @@ The listed Tweedie settings are power = 1.5 and alpha = 0.001. Listed features i
 - The page does not yet report top-k waiver recommendation quality, calibration by player/week, or uncertainty intervals.
 - A retrospective postseason view uses lineups known after the fact. It is explicitly a retrospective extrapolation, not a forecast that was saved before those games.
 - Results are specific to the reported player-week setup and should not be generalized to other time windows or categories.
+- The Statcast V2 notebook contains a separate walk-forward experiment for Fantasy 5×5 targets. Its results are not the source of the dashboard metrics above.
 
 ## Next validation steps
 
